@@ -1,0 +1,1 @@
+<?php session_start();if(!isset($_SESSION['role']) || $_SESSION['role']!=='manager'){http_response_code(403);exit;}header('Content-Type: text/csv');header('Content-Disposition: attachment; filename="dhis2_template.csv"');echo "week,district,suspected,confirmed,vaccinated,deaths,under5,female\n2026-11-23,Kampala,12,5,350,0,8,6\n";
